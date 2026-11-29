@@ -214,7 +214,7 @@ Paquet `publish` :
 | `gradle/libs.versions.toml` | Versions des bibliothèques |
 | `settings.gradle.kts` | Dépôts Maven et module `:app` |
 
-Compilation : `minSdk 24`, `targetSdk` et `compileSdk 37`, Gradle 9.6.0, plugin Android 9.4.1.
+Compilation : `minSdk 24`, `targetSdk` et `compileSdk 37`, Gradle 9.6.0, plugin Android 9.3.0.
 
 ## 6. Configuration de la base de données
 
